@@ -2,7 +2,6 @@
 
 
 double numero;
-string respuesta = "";
 bool decision = true;
 double numeroComparar;
 
@@ -43,12 +42,13 @@ do {
         Console.WriteLine("El numero a comparar es menor que el número base\n");
     }
     Console.WriteLine("¿Deseas comparar otro número? (S/N) o (Y/N): ");
-    respuesta = Console.ReadLine();
 
-    while(respuesta.ToLower() != "s" && respuesta.ToLower() != "n" && respuesta.ToLower() != "y")
+    string? respuesta = Console.ReadLine()?.Trim().ToLowerInvariant();
+
+    while(respuesta is not ("s" or "n" or "y"))
     {
-        Console.WriteLine("Respuesta inválida. Por favor ingresa S/N: ");
-        respuesta = Console.ReadLine();
+        Console.WriteLine("Respuesta inválida. Por favor ingresa S/N o Y/N: ");
+        respuesta = Console.ReadLine()?.Trim().ToLowerInvariant();
     }
     if(respuesta.ToLower() != "s" && respuesta.ToLower() != "y")
     {
