@@ -3,6 +3,9 @@
   <Folder Name="/src/01-fundamentos/">
     <Project Path="src/01-fundamentos/01-hola-mundo/01-hola-mundo.csproj" />
     <Project Path="src/01-fundamentos/02-tipos-y-valores/02-tipos-y-valores.csproj" />
-    <Project Path="src/01-fundamentos/03-algoritmos/03-algoritmos.csproj" />
+  </Folder>
+  <Folder Name="/src/01-fundamentos/03-algoritmos/">
+    <Project Path="src/01-fundamentos/03-algoritmos/01-ejercicio/01-ejercicio.csproj" />
+    <Project Path="src/01-fundamentos/03-algoritmos/02-ejercicio/02-ejercicio.csproj" />
   </Folder>
 </Solution>
