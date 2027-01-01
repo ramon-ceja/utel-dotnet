@@ -30,15 +30,15 @@ do{
     {
         Console.WriteLine("tu califición es A.");
     } 
-    else if(nota >= 80 && nota <= 89)
+    else if(nota >= 80 && nota < 90)
     {
         Console.WriteLine("tu califición es B.");
     }
-    else if(nota >= 70 && nota <= 79)
+    else if(nota >= 70 && nota < 80)
     {
         Console.WriteLine("tu califición es C.");
     }
-    else if(nota >= 60 && nota <= 69)
+    else if(nota >= 60 && nota < 70)
     {
         Console.WriteLine("tu califición es D.");
     }
